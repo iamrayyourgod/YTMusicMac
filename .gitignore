@@ -1,0 +1,13 @@
+# SwiftPM & Build outputs
+.build/
+.swiftpm/
+dist/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
